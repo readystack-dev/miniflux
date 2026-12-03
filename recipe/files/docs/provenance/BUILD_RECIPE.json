@@ -1,16 +1,16 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "miniflux",
-  "image": "readystack/miniflux:2.3.5-CE-ubuntu24.04-r4",
+  "image": "readystack/miniflux:2.3.6-CE-ubuntu24.04-r1",
   "build_method": "source-rebuild-go",
   "source": {
     "repo": "https://github.com/miniflux/v2",
-    "ref": "2.3.5",
+    "ref": "2.3.6",
     "builder_image": "golang:1.26.11-bookworm",
     "go_module_root": "miniflux.app/v2",
     "go_version_required": "1.26.0",
-    "source_date_epoch": 1795161110,
-    "source_date_epoch_provenance": "the time release 2.3.5-CE-ubuntu24.04-r4 was cut (2026-11-20T07:51:50Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit faecfa2fac61, dated 2026-11-01T03:55:08Z (source.commit_epoch).",
+    "source_date_epoch": 1796194446,
+    "source_date_epoch_provenance": "the time release 2.3.6-CE-ubuntu24.04-r1 was cut (2026-12-02T06:54:06Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a5ff7e7430ac, dated 2026-11-29T21:31:56Z (source.commit_epoch).",
     "build_env": {
       "CGO_ENABLED": "0",
       "GOTOOLCHAIN": "local"
@@ -18,9 +18,9 @@
     "_version_note": "Retargeted 2026-10-22 to 2.3.4, the latest GA (GitHub release 2026-10-20). The release tag has NO leading v -- it is `2.3.4`, not `v2.3.4` (see retarget_tag_pattern) -- while the go module path is miniflux.app/v2, so the `/v2` is the module major and not part of the version. go.mod declares `go 1.26.0` with no toolchain directive; the golang:1.26 builder (latest patch) satisfies it under GOTOOLCHAIN=local. No go.work.",
     "_vendor_note": "vendor/ is NOT committed, so the vendor stage runs the standard `go mod tidy -e && go mod vendor`. Deliberately does NOT set source.vendor_committed -- that knob is only correct for trees that ship their own vendor directory.",
     "_ui_note": "There is NO package.json anywhere in the tree. The stylesheets and scripts are committed under internal/ui/static/{css,js,bin} and pulled in by //go:embed at internal/ui/static/static.go. So this is a single-stage Go build with no Node builder at all -- the reason it was picked over authelia and gotify, which both need a frontend stage.",
-    "commit": "faecfa2fac61a91f4f69550bb1afd506c4b51749",
+    "commit": "a5ff7e7430ac37b1586fc1497ce640cf74ac258c",
     "source_date_epoch_basis": "release-cut",
-    "commit_epoch": 1793505308
+    "commit_epoch": 1795987916
   },
   "binaries_from_source": [
     {

@@ -6,13 +6,13 @@
 
 # Miniflux: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/miniflux:2.3.5-CE-ubuntu24.04-r4`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/miniflux:2.3.6-CE-ubuntu24.04-r1`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [2.3.5-CE-ubuntu24.04-r4](https://github.com/readystack-dev/miniflux/releases/tag/2.3.5-CE-ubuntu24.04-r4)
-- Image: [`docker.io/readystack/miniflux:2.3.5-CE-ubuntu24.04-r4`](https://hub.docker.com/r/readystack/miniflux/tags), manifest digest `sha256:d2b7bbf466fd39c1928fd8e609ddd9d757eae1d5a8285949834dbb8f92c7b98d`
+- Release: [2.3.6-CE-ubuntu24.04-r1](https://github.com/readystack-dev/miniflux/releases/tag/2.3.6-CE-ubuntu24.04-r1)
+- Image: [`docker.io/readystack/miniflux:2.3.6-CE-ubuntu24.04-r1`](https://hub.docker.com/r/readystack/miniflux/tags), manifest digest `sha256:65be17240fc81d50abbc90ffaf3431e41ebf0c84721ecfcf222a845d9b5e06c2`
 - Product page: https://readystack.dev/products/miniflux
 - Source and build recipe: https://readystack.dev/products/miniflux/recipe
-- Build trail: https://readystack.dev/products/miniflux/trail/2.3.5-CE-ubuntu24.04-r4
+- Build trail: https://readystack.dev/products/miniflux/trail/2.3.6-CE-ubuntu24.04-r1
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=miniflux
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/miniflux/v2, htt
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-11-20 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-12-03 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 7 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`miniflux`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-11-20; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-03; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/miniflux.
@@ -45,7 +45,7 @@ Miniflux is distributed under its upstream licence (Apache-2.0); the kit contain
 
 ## Download
 
-From the [2.3.5-CE-ubuntu24.04-r4 release](https://github.com/readystack-dev/miniflux/releases/tag/2.3.5-CE-ubuntu24.04-r4): `ReadyStack-miniflux-2.3.5-CE-ubuntu24.04-r4.tar.gz` (434.5 MB), SHA-256 `c3f29ec9985a195509432ac4ef3f58ddea1245680f4064bd96120f78542e7b5f`.
+From the [2.3.6-CE-ubuntu24.04-r1 release](https://github.com/readystack-dev/miniflux/releases/tag/2.3.6-CE-ubuntu24.04-r1): `ReadyStack-miniflux-2.3.6-CE-ubuntu24.04-r1.tar.gz` (434.7 MB), SHA-256 `1a0f4fd910a82452c4383549f0bf0a40d4abee83fde03213e1cea33f5b9eaf12`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-miniflux-2.3.5-CE-ubuntu24.04-r4.rebuild.json.sigstore ReadyStack-miniflux-2.3.5-CE-ubuntu24.04-r4.rebuild.json
+  --bundle ReadyStack-miniflux-2.3.6-CE-ubuntu24.04-r1.rebuild.json.sigstore ReadyStack-miniflux-2.3.6-CE-ubuntu24.04-r1.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-miniflux-2.3.5-CE-ubuntu24.04-r4.tar.gz
-cd 2.3.5-CE-ubuntu24.04-r4
+tar -xpzf ReadyStack-miniflux-2.3.6-CE-ubuntu24.04-r1.tar.gz
+cd 2.3.6-CE-ubuntu24.04-r1
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-miniflux-2.3.5-CE-ubuntu24.04-r4.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-miniflux-2.3.6-CE-ubuntu24.04-r1.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

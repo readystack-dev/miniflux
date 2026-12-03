@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "miniflux",
   "repo": "https://github.com/miniflux/v2",
-  "ref": "2.3.5",
-  "commit": "faecfa2fac61a91f4f69550bb1afd506c4b51749",
+  "ref": "2.3.6",
+  "commit": "a5ff7e7430ac37b1586fc1497ce640cf74ac258c",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,
