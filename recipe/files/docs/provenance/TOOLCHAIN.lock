@@ -1,9 +1,9 @@
 {
   "apt_refresh": [
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.13",
       "package": "libc6",
-      "reason": "UBUNTU-CVE-2026-84243: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     }
   ],
   "binaries_from_component_images": [],
@@ -22,7 +22,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1412,
+  "chain_id": 1571,
   "dep_bumps": [
     {
       "module": "golang.org/x/net",
@@ -43,13 +43,13 @@
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "builder"
     },
     {
-      "digest": "sha256:dc40a13b61304647ed7e5d581d246b86413dfc29d63c6d018310feb93cd98fc0",
-      "ref": "golang:1.26.11-bookworm",
+      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
+      "ref": "golang:1.26.12-bookworm",
       "role": "offline_builder"
     },
     {
@@ -70,16 +70,16 @@
       "CGO_ENABLED": "0",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.26.11-bookworm",
+    "builder_image": "golang:1.26.12-bookworm",
     "commit": "a5ff7e7430ac37b1586fc1497ce640cf74ac258c",
     "commit_epoch": 1795987916,
     "go_module_root": "miniflux.app/v2",
     "go_version_required": "1.26.0",
     "ref": "2.3.6",
     "repo": "https://github.com/miniflux/v2",
-    "source_date_epoch": 1796194446,
+    "source_date_epoch": 1796840633,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.3.6-CE-ubuntu24.04-r1 was cut (2026-12-02T06:54:06Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a5ff7e7430ac, dated 2026-11-29T21:31:56Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 2.3.6-CE-ubuntu24.04-r2 was cut (2026-12-09T18:23:53Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a5ff7e7430ac, dated 2026-11-29T21:31:56Z (source.commit_epoch)."
   },
   "version": "2.3.6"
 }
