@@ -22,12 +22,12 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1571,
+  "chain_id": 1626,
   "dep_bumps": [
     {
       "module": "golang.org/x/net",
-      "to": "v0.60.0",
-      "why": "Go 1.26.9 security release companion (golang.org/x/net fixes); added fleet-wide 2026-10-10 after coder 514 and mattermost 453 parked at verdict on it"
+      "to": "v0.64.0",
+      "why": "CVE-2026-97044, CVE-2026-97047: golang.org/x/net 0.63.0 -> 0.64.0 (was v0.60.0)"
     },
     {
       "module": "github.com/klauspost/compress",
@@ -43,8 +43,8 @@
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:3b99e9aac875be108f84977411858dff8155b1ee26f154a4c025139f7b3353ff",
-      "ref": "golang:1.26.12-bookworm",
+      "digest": "sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f",
+      "ref": "golang:1.27.5-bookworm",
       "role": "builder"
     },
     {
@@ -70,16 +70,16 @@
       "CGO_ENABLED": "0",
       "GOTOOLCHAIN": "local"
     },
-    "builder_image": "golang:1.26.12-bookworm",
+    "builder_image": "golang:1.27.5-bookworm",
     "commit": "a5ff7e7430ac37b1586fc1497ce640cf74ac258c",
     "commit_epoch": 1795987916,
     "go_module_root": "miniflux.app/v2",
     "go_version_required": "1.26.0",
     "ref": "2.3.6",
     "repo": "https://github.com/miniflux/v2",
-    "source_date_epoch": 1796840633,
+    "source_date_epoch": 1797377128,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.3.6-CE-ubuntu24.04-r2 was cut (2026-12-09T18:23:53Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a5ff7e7430ac, dated 2026-11-29T21:31:56Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 2.3.6-CE-ubuntu24.04-r3 was cut (2026-12-15T23:25:28Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a5ff7e7430ac, dated 2026-11-29T21:31:56Z (source.commit_epoch)."
   },
   "version": "2.3.6"
 }

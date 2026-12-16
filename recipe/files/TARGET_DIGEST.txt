@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:9c419d95617c4cdfeef3e3300482b02aa7170466b83783b2882995e53389d528
-config_digest=sha256:25124323a1675c83f142d0aca29ef0c19538144ba45c6b0559aeeb077056df5f
-tag=readystack/miniflux:2.3.6-CE-ubuntu24.04-r2
+image_manifest_digest=sha256:3ea12f3d2dfca1de47aa4a14caa0b3c49148e6d1c3a6db8609b4371f1aa23701
+config_digest=sha256:28079edfba435f5d266a0edadb455c5f70d925a23a21c7f6e069e89b2cc88f01
+tag=readystack/miniflux:2.3.6-CE-ubuntu24.04-r3
 probe_port=8080
 probe_path=/healthcheck
 probe_timeout=180
