@@ -1,9 +1,9 @@
 {
   "apt_refresh": [
     {
-      "min_version": "2.39-0ubuntu8.13",
+      "min_version": "2.39-0ubuntu8.14",
       "package": "libc6",
-      "reason": "CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
+      "reason": "UBUNTU-CVE-2026-146837: libc6 2.39-0ubuntu8.13 -> 2.39-0ubuntu8.14"
     }
   ],
   "binaries_from_component_images": [],
@@ -22,7 +22,7 @@
     }
   ],
   "build_method": "source-rebuild-go",
-  "chain_id": 1635,
+  "chain_id": 1746,
   "dep_bumps": [
     {
       "module": "golang.org/x/net",
@@ -77,9 +77,9 @@
     "go_version_required": "1.26.0",
     "ref": "2.3.6",
     "repo": "https://github.com/miniflux/v2",
-    "source_date_epoch": 1797396535,
+    "source_date_epoch": 1798106712,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.3.6-CE-ubuntu24.04-r4 was cut (2026-12-16T04:48:55Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a5ff7e7430ac, dated 2026-11-29T21:31:56Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 2.3.6-CE-ubuntu24.04-r5 was cut (2026-12-24T10:05:12Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a5ff7e7430ac, dated 2026-11-29T21:31:56Z (source.commit_epoch)."
   },
   "version": "2.3.6"
 }

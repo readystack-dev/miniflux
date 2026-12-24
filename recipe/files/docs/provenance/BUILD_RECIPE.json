@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "miniflux",
-  "image": "readystack/miniflux:2.3.6-CE-ubuntu24.04-r4",
+  "image": "readystack/miniflux:2.3.6-CE-ubuntu24.04-r5",
   "build_method": "source-rebuild-go",
   "source": {
     "repo": "https://github.com/miniflux/v2",
@@ -9,8 +9,8 @@
     "builder_image": "golang:1.27.5-bookworm",
     "go_module_root": "miniflux.app/v2",
     "go_version_required": "1.26.0",
-    "source_date_epoch": 1797396535,
-    "source_date_epoch_provenance": "the time release 2.3.6-CE-ubuntu24.04-r4 was cut (2026-12-16T04:48:55Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a5ff7e7430ac, dated 2026-11-29T21:31:56Z (source.commit_epoch).",
+    "source_date_epoch": 1798106712,
+    "source_date_epoch_provenance": "the time release 2.3.6-CE-ubuntu24.04-r5 was cut (2026-12-24T10:05:12Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit a5ff7e7430ac, dated 2026-11-29T21:31:56Z (source.commit_epoch).",
     "build_env": {
       "CGO_ENABLED": "0",
       "GOTOOLCHAIN": "local"

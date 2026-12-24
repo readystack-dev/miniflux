@@ -842,7 +842,7 @@ vendored/chisel/debs/base-passwd_3.6.3build1.deb
 vendored/chisel/debs/ca-certificates_20261130ubuntu0.24.04.1.deb
 vendored/chisel/debs/coreutils_9.4-3ubuntu6.3.deb
 vendored/chisel/debs/dash_0.5.12-6ubuntu5.deb
-vendored/chisel/debs/libc6_2.39-0ubuntu8.13.deb
+vendored/chisel/debs/libc6_2.39-0ubuntu8.14.deb
 vendored/chisel/debs/libssl3t64_3.0.13-0ubuntu3.18.deb
 vendored/chisel/debs/openssl_3.0.13-0ubuntu3.18.deb
 vendored/chisel/debs/tzdata_2026f-0ubuntu0.24.04.1.deb

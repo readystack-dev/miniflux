@@ -21,16 +21,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797396535,
-    "tree_hash": "sha256:99f30eac95886a4e28b39a1a5f5dbd48d03070923299235648b0bf90e633c529"
+    "source_date_epoch": 1798106712,
+    "tree_hash": "sha256:b5885cd81049c7d17d82a9ff721e42dfe7816d8af3490ef2d755b9f6b13c11ce"
   },
   "probe": {
     "skip": "this image needs db (not part of this archive); boot it with your own services as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:6a914d12d81d3be7d29f4e9a1680110aeafc316de7d3f8f5bc68dedd8c98eb9d",
-    "image_manifest_digest": "sha256:e8cb7af342269d3c0bc33a2c2560b0be7a6fc85713f5ee69abe5316bc5554b3c",
-    "name": "docker.io/readystack/miniflux:2.3.6-CE-ubuntu24.04-r4"
+    "config_digest": "sha256:8f7f3848569a09d1186ceb6b308a479dab76b3a8c1f8bb660cd757742fee3d78",
+    "image_manifest_digest": "sha256:433c791d1a61faba8abf31f61815cd81f40e2568b23a4a8566247957e15bbe82",
+    "name": "docker.io/readystack/miniflux:2.3.6-CE-ubuntu24.04-r5"
   }
 }

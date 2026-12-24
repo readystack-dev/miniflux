@@ -1,4 +1,4 @@
-# Provenance — Miniflux (`2.3.6-CE-ubuntu24.04-r4`)
+# Provenance — Miniflux (`2.3.6-CE-ubuntu24.04-r5`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-go`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1797396535` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1798106712` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/miniflux:2.3.6-CE-ubuntu24.04-r4` — index digest `sha256:7b2c0715ae3416547f6a9ad737641421e377dd8a7faa1f7a47d973d93833e89c` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:e8cb7af342269d3c0bc33a2c2560b0be7a6fc85713f5ee69abe5316bc5554b3c` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/miniflux:2.3.6-CE-ubuntu24.04-r5` — index digest `sha256:70f5632fc252c7120819df31b89fb7ec42734bddf9ba1be79abbb123d130b458` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:433c791d1a61faba8abf31f61815cd81f40e2568b23a4a8566247957e15bbe82` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/miniflux:2.3.6-CE-ubuntu24.04-r4`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/miniflux:2.3.6-CE-ubuntu24.04-r5`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-miniflux-2.3.6-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-miniflux-2.3.6-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/miniflux/trail/2.3.6-CE-ubuntu24.04-r4.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-miniflux-2.3.6-CE-ubuntu24.04-r5.trail.json`, published beside this archive and signed with the release key (`ReadyStack-miniflux-2.3.6-CE-ubuntu24.04-r5.trail.json.sigstore`), and readable at https://readystack.dev/products/miniflux/trail/2.3.6-CE-ubuntu24.04-r5.
 
